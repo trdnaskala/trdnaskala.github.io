@@ -1,7 +1,7 @@
 window.VSEBINA = {
   "naslovStrani": "Trdna Skala — Božja beseda, Slavljenje, Molitev",
-  "termin": "11. december 2026 ob 19.00 · Grad Rakovnik, Ljubljana",
-  "opomba": "Naslednji termini: 8. januar, 12. februar, 12. marec, 9. april, 14. maj in 11. junij 2027 ob 19.00.",
+  "termin": "11. december 2026 ob 19. uri · Grad Rakovnik, Ljubljana",
+  "opomba": "Naslednji termini: 8. januar, 12. februar, 12. marec, 9. april, 14. maj in 11. junij 2027 ob 19. uri.",
   "poslanstvo": "Ljubezen naj bo brez hinavščine. Odklanjajte zlo, oklepajte pa se dobrega. Drug drugega ljubite z bratovsko ljubeznijo. Tekmujte v medsebojnem spoštovanju. Ne popuščajte v vnemi, pač pa bodite goreči v duhu, služite Gospodu. Veselite se v upanju, potrpite v stiski, vztrajajte v molitvi, pomagajte svetim v potrebi, gojite gostoljubje.\n\nBlagoslavljajte tiste, ki vas preganjajo, blagoslavljajte jih in ne preklinjajte. Veselite se s tistimi, ki se veselijo, in jokajte s tistimi, ki jočejo. Drug do drugega gojite ista čustva, ne hrepenite po visokih stvareh, marveč se prilagajajte skromnim. Ne imejte se v svojih očeh za pametne. Nikomur ne vračajte hudega s hudim. Pred vsemi ljudmi skušajte delati dobro. Če je mogoče, kolikor je odvisno od vas, živite v miru z vsemi ljudmi.\n\nNe obračunavajte na svojo roko, predragi, ampak prepuščajte obračun božji jezi, saj je pisano: »Meni gre maščevanje, jaz bom povrnil,« pravi Gospod. Nasprotno: »Če je tvoj sovražnik lačen, mu daj jesti; če je žejen, mu daj piti; če boš namreč delal tako, mu boš sipal na glavo žarečega oglja.« Ne daj se premagati hudemu, temveč premagaj hudo z dobrim.",
   "email": "info@trdnaskala.si",
   "telefon": "031 810 617",
@@ -53,7 +53,7 @@ window.VSEBINA = {
       "velikostPisave": ""
     },
     {
-      "naslov": "Slava Ti Gospod",
+      "naslov": "Slava Ti, Gospod",
       "opis": "",
       "avtor": "Marija in Silvester Bukovec",
       "povezava": "https://youtu.be/ZFANEfTp6QM?si=3NUWPckhXEGcIsnH",
@@ -218,7 +218,7 @@ window.VSEBINA = {
       "konec": "2027-10-24",
       "ura": "",
       "lokacija": "Crikvenica",
-      "opis": "Skupaj odpremo novo sezono z Božjo besedo, molitvijo in glasbenim slavljenjem. Program, prizorišče in prijave objavimo naknadno.",
+      "opis": "Skupaj odpremo novo sezono z Božjo Besedo, molitvijo in  slavljenjem. Program, prizorišče in prijave objavimo naknadno.",
       "slika": "",
       "video": "",
       "povezava": "mailto:info@trdnaskala.si",
@@ -322,22 +322,22 @@ window.VSEBINA = {
       "t024": "Skupaj.",
       "t025": "Na trdnem",
       "t026": "temelju.",
-      "t027": "Smo Trdna Skala. Skupnost ljudi, ki nas povezuje želja po spoznavanju Boga in njegove besede.",
-      "t028": "Temelj našega povezovanja so mesečna srečanja s proučevanjem Svetega pisma. Prostor namenjamo tudi molitvi in glasbenemu slavljenju.",
-      "t029": "Naša ustanovitvena svetopisemska misel je Jer 33,3 — povabilo, da Boga kličemo in mu prisluhnemo.",
+      "t027": "Smo Trdna Skala. Skupnost ljudi, ki nas povezuje želja po spoznavanju Boga in Njegove besede.",
+      "t028": "Temelj našega povezovanja so mesečna srečanja z raziskovanjem in odkrivanjem Svetega pisma. Prostor namenjamo tudi molitvi in slavljenju z glasbo.",
+      "t029": "Naša ustanovitvena svetopisemska misel je Jer 33,3 — povabilo, da Boga kličemo in Mu prisluhnemo.",
       "t030": "Spoznaj, kako se srečujemo ↗"
     },
     "Poslanstvo": {
       "t031": "NAŠE POSLANSTVO / RIM 12,9–21",
       "t032": "Ljubiti iskreno.",
-      "t033": "Živeti dobro.",
+      "t033": "Živeti dobro in prijetno.",
       "t034": "Naše poslanstvo črpamo iz Pavlovega pisma Rimljanom: ljubiti brez hinavščine, vztrajati v molitvi in premagovati hudo z dobrim.",
       "t035": "01",
       "t036": "Ljubezen in spoštovanje",
       "t037": "Drug drugega ljubimo z bratovsko ljubeznijo. Veselimo se z veselimi in smo blizu tistim, ki jočejo.",
       "t038": "02",
       "t039": "Molitev in gostoljubje",
-      "t040": "V upanju se veselimo, v stiski vztrajamo. Pomagamo ljudem v potrebi in odpiramo prostor za druge.",
+      "t040": "V upanju se veselimo, v stiski vztrajamo. Pomagamo ljudem v potrebi in prostor odpiramo vsem.",
       "t041": "03",
       "t042": "Mir in dobrota",
       "t043": "Kolikor je odvisno od nas, živimo v miru z vsemi. Na hudo odgovarjamo z dobrim.",
@@ -348,12 +348,12 @@ window.VSEBINA = {
       "t046": "02 / SREČANJA",
       "t047": "Enkrat na mesec.",
       "t048": "Čas za bistveno.",
-      "t049": "Ustavimo se, odpremo Sveto pismo in skupaj iščemo, kaj nam Božja beseda govori v vsakdanjem življenju.",
+      "t049": "Ustavimo se, se posvetimo Svetemu pismu in skupaj odkrivamo kaj nam Božja Beseda govori za vsakdanje življenje.",
       "t050": "MESEČNA SREČANJA",
       "t051": "Vabljeni",
       "t052": "med nas.",
       "t053": "V središču",
-      "t054": "Proučevanje Svetega pisma",
+      "t054": "Raziskovanje Svetega pisma",
       "t055": "Skupaj",
       "t056": "Molitev in glasbeno slavljenje",
       "t057": "Naslednji termin",
@@ -366,7 +366,7 @@ window.VSEBINA = {
       "t059": "DOGODKI / SKUPNOST SKOZI LETO",
       "t060": "Srečanja, ki",
       "t061": "nas povezujejo.",
-      "t062": "Od moške skupine do tradicionalnega otvoritvenega vikenda v Crikvenici. Tukaj najdeš prihajajoče dogodke in arhiv videonapovednikov."
+      "t062": "Od moške skupine do tradicionalnega duhovnega vikenda v Crikvenici. Tukaj najdeš prihajajoče dogodke in arhiv videonapovednikov."
     },
     "Scripture": {
       "t063": "NAŠ TEMELJ / JER 33,3",
@@ -379,7 +379,7 @@ window.VSEBINA = {
       "t068": "03 / SVETOPISEMSKE MISLI",
       "t069": "Beseda za",
       "t070": "vsak dan.",
-      "t071": "Svetopisemske misli za trenutek zbranosti, spodbudo in molitev med našimi srečanji.",
+      "t071": "Svetopisemske misli za trenutek zbranosti, spodbudo in molitev.",
       "t072": "Izberi fotografijo za večji prikaz ↗"
     },
     "Glasba": {
@@ -418,7 +418,7 @@ window.VSEBINA = {
   },
   "povezave": {
     "Splošno": {
-      "l001": "Trdna Skala. Mesečna srečanja ob proučevanju Svetega pisma, molitvi in glasbenem slavljenju.",
+      "l001": "Trdna Skala. Mesečna srečanja ob raziskovanju Svetega pisma, molitvi in glasbenem slavljenju.",
       "l002": "#vsebina",
       "l017": "Zapri fotografijo",
       "l018": ""
