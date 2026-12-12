@@ -78,6 +78,15 @@ window.VSEBINA = {
       "barvaBesedila": "",
       "barvaOzadja": "",
       "velikostPisave": ""
+    },
+    {
+      "naslov": "Spotify - Marija in Silvester Bukovec",
+      "opis": "",
+      "avtor": "",
+      "povezava": "https://open.spotify.com/artist/3FGp2H1J69fYYonCRloc9n?si=0mRtifzaScaazcfvSfZjuw",
+      "barvaBesedila": "",
+      "barvaOzadja": "",
+      "velikostPisave": ""
     }
   ],
   "galerija": [
