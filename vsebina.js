@@ -1,7 +1,7 @@
 window.VSEBINA = {
   "naslovStrani": "Trdna Skala — Božja beseda, Slavljenje, Molitev",
-  "termin": "11. december 2026 ob 19. uri · Grad Rakovnik, Ljubljana",
-  "opomba": "Naslednji termini: 8. januar, 12. februar, 12. marec, 9. april, 14. maj in 11. junij 2027 ob 19. uri.",
+  "termin": "8. januar 2027 ob 19. uri · Grad Rakovnik, Ljubljana",
+  "opomba": "Naslednji termini: 12. februar, 12. marec, 9. april, 14. maj in 11. junij 2027 ob 19. uri.",
   "poslanstvo": "Ljubezen naj bo brez hinavščine. Odklanjajte zlo, oklepajte pa se dobrega. Drug drugega ljubite z bratovsko ljubeznijo. Tekmujte v medsebojnem spoštovanju. Ne popuščajte v vnemi, pač pa bodite goreči v duhu, služite Gospodu. Veselite se v upanju, potrpite v stiski, vztrajajte v molitvi, pomagajte svetim v potrebi, gojite gostoljubje.\n\nBlagoslavljajte tiste, ki vas preganjajo, blagoslavljajte jih in ne preklinjajte. Veselite se s tistimi, ki se veselijo, in jokajte s tistimi, ki jočejo. Drug do drugega gojite ista čustva, ne hrepenite po visokih stvareh, marveč se prilagajajte skromnim. Ne imejte se v svojih očeh za pametne. Nikomur ne vračajte hudega s hudim. Pred vsemi ljudmi skušajte delati dobro. Če je mogoče, kolikor je odvisno od vas, živite v miru z vsemi ljudmi.\n\nNe obračunavajte na svojo roko, predragi, ampak prepuščajte obračun božji jezi, saj je pisano: »Meni gre maščevanje, jaz bom povrnil,« pravi Gospod. Nasprotno: »Če je tvoj sovražnik lačen, mu daj jesti; če je žejen, mu daj piti; če boš namreč delal tako, mu boš sipal na glavo žarečega oglja.« Ne daj se premagati hudemu, temveč premagaj hudo z dobrim.",
   "email": "info@trdnaskala.si",
   "telefon": "031 810 617",
